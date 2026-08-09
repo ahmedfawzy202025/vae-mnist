@@ -2,7 +2,7 @@
 
 A convolutional VAE built from scratch in PyTorch, trained on MNIST, covering the full generative modeling loop: reconstruction, unconditional generation from the prior, and latent-space interpolation.
 
-**Course project:** Generative Artificial Intelligence (ARTI5001), Master of AI & ML, University of Adelaide — Credit (71/100), 2026.
+**Course project:** Generative Artificial Intelligence (ARTI5001), Master of AI & ML, University of Adelaide - 2026.
 
 ## Architecture
 
