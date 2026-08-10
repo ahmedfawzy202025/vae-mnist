@@ -2,8 +2,6 @@
 
 A convolutional VAE built from scratch in PyTorch, trained on MNIST, covering the full generative modeling loop: reconstruction, unconditional generation from the prior, and latent-space interpolation.
 
-**Course project:** Generative Artificial Intelligence (ARTI5001), Master of AI & ML, University of Adelaide - 2026.
-
 ## Architecture
 
 **Encoder:** two strided Conv2d layers (32, 64 channels) with BatchNorm, flattened to a dense layer, then two linear heads producing μ and log σ² for a 16-dimensional latent space.
